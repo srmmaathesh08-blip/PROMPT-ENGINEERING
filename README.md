@@ -425,3 +425,5 @@ ChatGPT and Gemini are both advanced Generative AI tools that support education,
 **Result**
 
 Thus, the comparison between ChatGPT and Gemini was successfully studied and evaluated based on accuracy, creativity, hallucination, reasoning, speed and engineering usefulness. Both AI tools have different strengths and are useful for various engineering and educational applications.
+
+
