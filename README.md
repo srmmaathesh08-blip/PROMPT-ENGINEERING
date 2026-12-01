@@ -1,4 +1,4 @@
-  **Aim:	Comprehensive Report on the Fundamentals of Generative AI and Large Language Models (LLMs)**
+##  **Aim:	Comprehensive Report on the Fundamentals of Generative AI and Large Language Models (LLMs)**
  
 Experiment:
 
@@ -8,7 +8,7 @@ Develop a comprehensive report for the following exercises:
 3.	Generative AI applications.
 4.	Generative AI impact of scaling in LLMs.
 
- **Algorithm: Step 1: Define Scope and Objectives**
+## **Algorithm: Step 1: Define Scope and Objectives**
  
 1.1 Identify the goal of the report (e.g., educational, research, tech overview)
 1.2 Set the target audience level (e.g., students, professionals)
@@ -60,11 +60,11 @@ Step 7: Finalize and Export
 7.2 Export as PDF or desired format
 7.3 Prepare a brief presentation if required (optional)
 
-**AI TOOLS REQUIRED:** 
+ ## **AI TOOLS REQUIRED:** 
 
 ChatGPT Gemini 
 
-**1. Explain the foundational concepts of Generative AI.**
+## **1. Explain the foundational concepts of Generative AI.**
 
 **Prompt:** 
 
@@ -72,7 +72,7 @@ Explain the foundational concepts of Generative AI in a simple, clear and studen
 
 
 
-**ChatGPT Response:**
+## **ChatGPT Response:**
 
 Foundational Concepts of Generative AI :
 
@@ -107,7 +107,7 @@ Engineering – Designing and coding.
 Entertainment – Creating music and videos.
 Business – Chatbots and report generation.
 
-**Gemini Response:**
+## **Gemini Response:**
 
 Generative AI is a branch of artificial intelligence that creates original data—such as text, code, images, audio, and 3D designs—by learning patterns from large datasets instead of just classifying inputs.
 
@@ -133,7 +133,7 @@ Software & Hardware: Code generation, debugging, test cases, and PCB/CAD design 
 Data & Robotics: Generating synthetic edge-case training data and simulation scenarios.
 Productivity & R&D: Literature summarization, technical documentation, and rapid prototyping.
 
-**2. Focusing on Generative AI architectures. (like transformers)**
+## **2. Focusing on Generative AI architectures. (like transformers)**
 
 Prompt:
 
@@ -196,13 +196,13 @@ Generative AI relies on four core architectures, each generating new data throug
 * **Key Features:** High photorealism, fine texture detail, and stable training, though slower inference due to multi-step denoising.
 * **Applications:** Text-to-image/video generation (Midjourney, Stable Diffusion), photo restoration, and molecular/drug design.
 
-**3. Generative AI applications.**
+## **3. Generative AI applications.**
 
 **Prompt:**
 
 Explain the architecture of Generative AI with a neat diagram and list its major applications. Keep the answer short, clear and suitable for an undergraduate engineering assignment
 
-**ChatGPT Response:**
+## **ChatGPT Response:**
 
 ### **Architecture of Generative AI**
 
@@ -241,7 +241,7 @@ Generative AI consists of input processing, a trained AI model and output genera
 
 **Conclusion:** Generative AI helps create new content, improves productivity and supports innovation in various fields.
 
-**Gemini Response:**
+## **Gemini Response:**
 
 A practical **Generative AI architecture** combines data pipelines, compute infrastructure, core foundation models, orchestration/adaptation layers, and user-facing applications so models can learn patterns and generate new outputs reliably.
 
@@ -263,13 +263,13 @@ A practical **Generative AI architecture** combines data pipelines, compute infr
 * **Media, Content & Research:** Drafting technical reports, translating languages, summarizing literature, and generating images, audio, or 3D concepts.
 * **Enterprise & Customer Workflows:** Building domain Q&A assistants, automating ticket triage, and extracting structured insights from unstructured records.
 
-**4. Generative AI impact of scaling in LLMs.**
+## **4. Generative AI impact of scaling in LLMs.**
 
 **Prompt:**
 
 Explain the impact of scaling in Large Language Models (LLMs). Describe how increasing model size, training data and computing power improves AI performance. Keep the answer short and suitable for an undergraduate engineering assignment
 
-**ChatGPT Response:**
+## **ChatGPT Response:**
 
 ### **Impact of Scaling in Large Language Models (LLMs)**
 
@@ -288,7 +288,7 @@ Scaling in LLMs means increasing the model size, training data and computing pow
 
 **Conclusion:** Scaling improves the accuracy, knowledge, efficiency and overall performance of Large Language Models (LLMs).
 
-**Gemini Response:**
+## **Gemini Response:**
 
 **Scaling** in Large Language Models (LLMs) refers to systematically increasing **model size** (parameter count), **training data** (token count), and **computing power** (FLOPs and accelerator hardware) to improve language understanding, reasoning, and generation. According to **neural scaling laws**, test loss decreases predictably as a **power law** as these resources grow—meaning steady gains require exponentially more scale.
 
@@ -317,13 +317,13 @@ Scaling in LLMs means increasing the model size, training data and computing pow
 | **Training Data ($D$)** | Coverage & diversity (tokens) | Better generalization & fewer blind spots | Quality/uniqueness limits & diminishing returns |
 | **Compute ($C$)** | Processing throughput (FLOPs) | Enables large-scale training & faster runs | High energy, hardware, and monetary cost |
 
-**5. Explain about LLM and how it is built**
+## **5. Explain about LLM and how it is built**
 
 **Prompt:**
 
 Explain what a Large Language Model (LLM) is and how it is built. Describe its main stages, including data collection, data preprocessing, model training, fine-tuning and deployment. Keep the answer short, simple and suitable for an undergraduate engineering assignment. 
 
-**ChatGPT Response:**
+## **ChatGPT Response:**
 
 ### **Large Language Model (LLM) and How It Is Built**
 
@@ -345,7 +345,7 @@ A Large Language Model (LLM) is an AI model trained using large amounts of text 
 
 **Conclusion:** An LLM is built through these five stages to understand language, answer questions and generate meaningful content.
 
-**Gemini Response:**
+## **Gemini Response:**
 
 A **Large Language Model (LLM)** is a deep learning model—typically built on the **Transformer** architecture with billions or trillions of parameters—trained on massive text and code datasets to understand, reason over, and generate human-like language. Instead of storing fixed rules, it learns statistical patterns of language and predicts the next token given prior context.
 
@@ -379,7 +379,7 @@ To serve users reliably at scale, engineers optimize and host the model:
 * **Model Optimization:** Apply **quantization** (lower numerical precision like FP8 or INT4), pruning, or distillation to reduce memory footprint and speed up inference.
 * **Serving & Guardrails:** Deploy behind APIs with batching, caching, latency monitoring, input/output filters, and optional retrieval systems to ground answers in up-to-date sources.
 
-**1.Comparison: CHATGPT VS GEMINI**
+## **1.Comparison: CHATGPT VS GEMINI**
 
 ## **1. Comparison: ChatGPT vs Gemini**
 
@@ -392,7 +392,6 @@ To serve users reliably at scale, engineers optimize and host the model:
 | **Speed**                  | Response speed depends on the selected model.                                 | Often provides fast responses, depending on the model.                     |
 | **Engineering Usefulness** | Useful for coding, circuit explanations, calculations and technical learning. | Useful for technical research, coding, diagrams and analysing information. |
 
-**2. Detailed Comparison**
 
 ## **Detailed Comparison: ChatGPT vs Gemini**
 
@@ -408,21 +407,21 @@ To serve users reliably at scale, engineers optimize and host the model:
 
 **6. Engineering Usefulness:** ChatGPT helps engineering students understand electrical circuits, solve numerical problems, write programming code and learn technical concepts. Gemini helps with technical research, analysing engineering documents, understanding diagrams and supporting programming tasks.
 
-**3. Overall Evaluation**
+## **3. Overall Evaluation**
 
-**Google Gemini**
+## **Google Gemini**
 
 Gemini is a powerful Generative AI tool that performs well in research, information analysis, multimodal tasks and integration with Google services. It is useful for engineering students in analysing documents, understanding diagrams, searching technical information and supporting programming activities. However, it may also produce incorrect or misleading answers that need verification.
 
-**ChatGPT**
+## **ChatGPT**
 
 ChatGPT is a powerful Generative AI tool that performs well in creativity, accuracy, logical reasoning and step-by-step problem-solving. It is highly useful for engineering students in understanding technical concepts, solving numerical problems, writing programs and preparing assignments. However, it may sometimes generate incorrect information that needs verification.
 
-**4. Final Conclusion**
+## **4. Final Conclusion**
 
 ChatGPT and Gemini are both advanced Generative AI tools that support education, research and engineering applications. ChatGPT is useful for creative tasks, detailed explanations and logical problem-solving, while Gemini is useful for research, information analysis and multimodal applications. Both have their own advantages and limitations. Therefore, choosing the right AI tool depends on the user's requirements and the task being performed.
 
-**Result**
+## **Result**
 
 Thus, the comparison between ChatGPT and Gemini was successfully studied and evaluated based on accuracy, creativity, hallucination, reasoning, speed and engineering usefulness. Both AI tools have different strengths and are useful for various engineering and educational applications.
 
